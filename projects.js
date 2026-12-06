@@ -1,0 +1,2 @@
+// Replace these provisional entries with your approved project details.
+const projects=[{id:'video-wall',title:'Modular Video Wall',category:'Fabrication · Installation',type:0},{id:'mechanical-claw',title:'Mechanical Claw',category:'Wearable · Kinetic Design',type:1},{id:'electronics',title:'Interactive Electronics',category:'Hardware · Programming',type:2},{id:'arcade',title:'Arcade Fabrication',category:'Assembly · Fabrication',type:3}];

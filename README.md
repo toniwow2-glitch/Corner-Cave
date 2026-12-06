@@ -1,2 +1,2 @@
-# Corner-Cave
-Portfolio 
+# Anthony Williams portfolio
+Upload all files in this folder to the root of the public repository `toniwow2-glitch.github.io`. In Settings > Pages choose Deploy from a branch, main, / (root), Save. Open index.html locally to preview. Edit projects.js to change titles, categories, descriptions, contributions and optional image paths (e.g. image:'images/project.jpg'). Replace provisional biography and contact information in index.html before sharing professionally. DM Sans loads from Google Fonts with Arial fallback. Project illustrations are placeholders, not photographs. No email or resume has been supplied. 
